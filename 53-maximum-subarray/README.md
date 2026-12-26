@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Divide and Conquer`, `Dynamic Programming` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.3 MB |
-| **Synced** | 2026-10-26T10:45:12.182Z |
+| **Memory** | 71.7 MB |
+| **Synced** | 2026-12-26T17:49:06.602Z |
 
 ## Links
 
