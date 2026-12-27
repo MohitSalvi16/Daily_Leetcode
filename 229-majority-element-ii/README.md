@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Hash Table`, `Sorting`, `Counting`, `Boyer–Moore Majority Vote Algorithm` |
 | **Language** | cpp |
-| **Runtime** | 10 ms |
-| **Memory** | 26.6 MB |
-| **Synced** | 2026-12-27T12:38:47.609Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-27T12:52:27.106Z |
 
 ## Links
 
