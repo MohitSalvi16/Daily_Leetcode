@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Dynamic Programming` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.1 MB |
-| **Synced** | 2026-12-28T13:05:54.801Z |
+| **Memory** | 8 MB |
+| **Synced** | 2026-12-28T17:57:31.638Z |
 
 ## Links
 
