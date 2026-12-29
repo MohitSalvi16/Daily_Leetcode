@@ -1,30 +1,4 @@
 class Solution {
 public:
-    void sortColors(vector<int>& nums) {
-
-        int zero = 0;
-        int first = 0;
-        int second = 0;
-        int n = nums.size();
-        for (int i = 0; i < n; i++) {
-            if (nums[i] == 0) {
-                zero++;
-            } else if (nums[i] == 1) {
-                first++;
-            }
-            else{
-                second++;
-            }
-        }
-
-        for(int j=0;j<zero;j++){
-        nums[j]=0;
-        }
-        for(int k=zero;k<zero+first;k++){
-        nums[k]=1;
-        }
-        for(int l=zero+first;l<n;l++){
-        nums[l]=2;
-        }
-    }
+    void sortColors(vector<int>& nums) { sort(nums.begin(), nums.end()); }
 };
