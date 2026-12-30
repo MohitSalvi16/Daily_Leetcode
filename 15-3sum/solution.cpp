@@ -1,24 +1,23 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        int k = nums.size();
-
         set<vector<int>> st;
-        int n=nums.size();
+        int n = nums.size();
 
         for (int i = 0; i < n; i++) {
+            set<int> hashmap;
             for (int j = i + 1; j < n; j++) {
-                for (int k = j + 1; k < n; k++) {
-                    if(nums[i]+nums[j]+nums[k]==0){
-                        vector<int> temp={nums[i],nums[j],nums[k]};
-                        sort(temp.begin(),temp.end());
-                        st.insert(temp);
-                    }
+                int third= -(nums[i]+nums[j]);
+                if(hashmap.find(third)!=hashmap.end()){
+                vector<int> temp = {nums[i], nums[j], third};
+                sort(temp.begin(), temp.end());
+                st.insert(temp);
                 }
+                hashmap.insert(nums[j]);
             }
         }
 
-        vector<vector<int>> ans(st.begin(),st.end());
+        vector<vector<int>> ans(st.begin(), st.end());
         return ans;
     }
 };
