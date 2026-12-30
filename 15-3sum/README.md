@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Two Pointers`, `Sorting` |
 | **Language** | python3 |
-| **Runtime** | 3229 ms |
-| **Memory** | 24.1 MB |
-| **Synced** | 2026-12-30T06:56:46.812Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-30T08:08:27.441Z |
 
 ## Links
 
