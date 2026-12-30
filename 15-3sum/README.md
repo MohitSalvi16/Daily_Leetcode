@@ -4,10 +4,10 @@
 |--------|-------|
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Two Pointers`, `Sorting` |
-| **Language** | python3 |
+| **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.2 MB |
-| **Synced** | 2026-12-30T08:10:40.044Z |
+| **Memory** | 19.1 MB |
+| **Synced** | 2026-12-30T08:22:50.735Z |
 
 ## Links
 
