@@ -4,13 +4,15 @@ class Solution:
         st=set()
 
         for i in range(n):
+            hashmap=set()
             for j in range(i+1,n):
-                for k in range(j+1,n):
-                    if nums[i] + nums[j] + nums[k] == 0:
-                        temp=[nums[i],nums[j],nums[k]]
+                    third=-(nums[i] + nums[j])
+                    if third in hashmap:
+                        temp=[nums[i],nums[j],third]
                         temp.sort()
                         st.add(tuple(temp))
+                    hashmap.add(nums[j])
         ans=[list(t) for t in st]
 
         return ans
-                        
+
