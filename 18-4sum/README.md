@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Two Pointers`, `Sorting` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
+| **Runtime** | 1 ms |
 | **Memory** | 8.4 MB |
-| **Synced** | 2026-12-31T08:08:01.292Z |
+| **Synced** | 2026-12-31T08:09:21.037Z |
 
 ## Links
 
