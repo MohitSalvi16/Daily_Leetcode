@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Two Pointers`, `Sorting` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 19.5 MB |
-| **Synced** | 2026-12-31T07:40:20.945Z |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-31T08:08:01.292Z |
 
 ## Links
 
