@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Two Pointers`, `Sorting` |
 | **Language** | python3 |
 | **Runtime** | 0 ms |
-| **Memory** | 8.2 MB |
-| **Synced** | 2026-12-31T09:46:11.520Z |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-31T09:59:25.587Z |
 
 ## Links
 
