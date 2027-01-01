@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Array`, `Hash Table` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-10-22T16:26:57.889Z |
+| **Runtime** | 110 ms |
+| **Memory** | 14.1 MB |
+| **Synced** | 2027-01-01T15:45:33.806Z |
 
 ## Links
 
