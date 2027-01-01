@@ -4,10 +4,10 @@
 |--------|-------|
 | **Difficulty** | Easy |
 | **Tags** | `Binary Search`, `Interactive` |
-| **Language** | cpp |
-| **Runtime** | 2 ms |
-| **Memory** | 7.9 MB |
-| **Synced** | 2027-01-01T09:23:04.005Z |
+| **Language** | python3 |
+| **Runtime** | 43 ms |
+| **Memory** | 19.1 MB |
+| **Synced** | 2027-01-01T09:40:55.309Z |
 
 ## Links
 
