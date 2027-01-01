@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Binary Search`, `Interactive` |
 | **Language** | cpp |
-| **Runtime** | 1 ms |
-| **Memory** | 8 MB |
-| **Synced** | 2027-01-01T09:22:02.218Z |
+| **Runtime** | 2 ms |
+| **Memory** | 7.9 MB |
+| **Synced** | 2027-01-01T09:23:04.005Z |
 
 ## Links
 
