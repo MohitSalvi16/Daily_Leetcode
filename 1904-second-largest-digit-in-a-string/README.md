@@ -6,8 +6,8 @@
 | **Tags** | `Hash Table`, `String` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 9.4 MB |
-| **Synced** | 2027-01-02T10:22:05.267Z |
+| **Memory** | 19.6 MB |
+| **Synced** | 2027-01-02T10:25:48.972Z |
 
 ## Links
 
