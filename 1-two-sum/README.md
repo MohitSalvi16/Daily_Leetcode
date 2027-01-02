@@ -4,10 +4,10 @@
 |--------|-------|
 | **Difficulty** | Easy |
 | **Tags** | `Array`, `Hash Table` |
-| **Language** | python3 |
+| **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.5 MB |
-| **Synced** | 2027-01-01T19:10:54.809Z |
+| **Memory** | 19.5 MB |
+| **Synced** | 2027-01-02T04:44:54.210Z |
 
 ## Links
 
